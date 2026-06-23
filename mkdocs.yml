@@ -1,0 +1,59 @@
+site_name: 嵌入式C/C++基础教程
+site_description: 为STM32开发打下坚实的C/C++语言基础（volatile、位操作、内存模型、启动文件、优化、调试、原子操作）
+site_url: https://zhangshengasdf.github.io/embedded-cpp-basics/
+repo_url: https://github.com/zhangshengasdf/embedded-cpp-basics
+repo_name: zhangshengasdf/embedded-cpp-basics
+edit_uri: edit/master/
+
+docs_dir: docs
+site_dir: site
+exclude_docs: |
+  .omo/
+  .ruff_cache/
+  *.pyc
+  __pycache__/
+  exercises/
+
+theme:
+  name: material
+  language: zh
+  features:
+    - navigation.footer
+    - navigation.tracking
+    - search.suggest
+    - search.highlight
+  palette:
+    - scheme: default
+      primary: teal
+      toggle:
+        icon: material/brightness-7
+        name: 切换暗色模式
+    - scheme: slate
+      primary: teal
+      toggle:
+        icon: material/brightness-4
+        name: 切换亮色模式
+
+plugins:
+  - search:
+      lang: [en, ja]
+
+markdown_extensions:
+  - admonition
+  - codehilite
+  - toc:
+      permalink: true
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+
+nav:
+  - 首页: README.md
+  - 第01章 · volatile关键字深度剖析: 01-volatile-keyword/README.md
+  - 第02章 · const与static关键字: 02-const-static/README.md
+  - 第03章 · 位操作与位域: 03-bit-operations/README.md
+  - 第04章 · 内存模型: 04-memory-model/README.md
+  - 第05章 · 链接过程与启动文件: 05-linker-startup/README.md
+  - 第06章 · 编译器优化: 06-compiler-optimization/README.md
+  - 第07章 · 调试技术: 07-debugging/README.md
+  - 第08章 · 原子操作与内存屏障: 08-atomic-memory-barriers/README.md
